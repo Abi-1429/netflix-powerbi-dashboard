@@ -6,34 +6,90 @@
   <img src="banner.png" alt="Netflix Content Analysis Dashboard Banner" width="100%" />
 </a>
 
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a1a1a,70:8B0000,100:E50914&height=150&section=header&text=THE%20NETFLIX%20CATALOGUE&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=A%20Power%20BI%20Portfolio%20Monograph&descAlignY=62&descSize=15&descColor=E50914" width="100%" />
+
+<br />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&pause=1400&color=E50914&center=true&vCenter=true&width=760&lines=8%2C807+titles.+122+nations.+One+catalogue.;A+study+in+streaming+geography.;1925+%E2%80%94+2021%2C+in+motion.)](https://git.io/typing-svg)
+
+<br />
+
+<img src="https://img.shields.io/badge/Issue-01-E50914?style=flat-square" />
+<img src="https://img.shields.io/badge/Pages-8%2C807-1a1a1a?style=flat-square" />
+<img src="https://img.shields.io/badge/Countries-122-1a1a1a?style=flat-square" />
+<img src="https://img.shields.io/badge/Edition-2021-1a1a1a?style=flat-square" />
+<img src="https://img.shields.io/badge/Built%20with-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+
 <br /><br />
 
-**[Dashboard Preview](#dashboard-preview)** &nbsp;·&nbsp; **[Global vs. India](#global-vs-india)** &nbsp;·&nbsp; **[Rankings Explorer](#rankings-explorer)** &nbsp;·&nbsp; **[Data Model](#data-model)** &nbsp;·&nbsp; **[Run Locally](#run-locally)** &nbsp;·&nbsp; **[Download .pbix](https://github.com/Abi-1429/netflix-powerbi-dashboard/raw/main/netflix.pbix)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/abi-data-analyst)**
+<sub>**Contents**</sub><br />
+[🎬 The Feature](#dashboard-preview) · [🌐 The Comparison](#global-vs-india) · [🏆 The Rankings](#rankings-explorer) · [🧱 The Method](#data-model) · [🚀 The Setup](#run-locally) · [⬇️ The File](https://github.com/Abi-1429/netflix-powerbi-dashboard/raw/main/netflix.pbix)
 
 </div>
 
 ---
 
-An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix titles** across **122 producing nations** (`1925–2021`). Built with a dark visual identity, dynamic country-level slicers, auto-updating uppercase DAX chart titles, and live **Key Insights** narrative cards.
+<br />
 
-> **Interactive tip:** Click any **dashboard preview** or **chart** to zoom full-size, and use the **`▶`** toggles below to explore Top 10 rankings and setup steps.
+## <sub>§ 01</sub> &nbsp; The Lead Story
 
----
+<table>
+<tr>
+<td width="62%" valign="top">
+
+### A catalogue, read as a map.
+
+**Netflix's library is not a list. It is a geography** — 8,807 titles, 122 producing nations, and a century of release dates compressed into a single, filterable surface.
+
+This dashboard treats that surface as a **narrative instrument**. Choose a country and the prose responds. The titles change. The insight cards rewrite themselves. The donut re-balances. What you are reading is not a report — it is an *argument about how streaming thinks*.
+
+The design is deliberately quiet: charcoal ground, crimson signal, and enough whitespace to let the numbers speak.
+
+</td>
+<td width="38%" valign="top">
+
+> ### “India is **92%** movies. The world is **69.6%**.”
+>
+> **+22.4 percentage points** of difference, hiding in plain sight between a global view and a single filter click.
+>
+> <sub>— from the Key Insights card, India view</sub>
+
+<br />
+
+> ### “The peak was **2019**.”
+>
+> **2,016 titles** added in one year — then a quiet, steady retreat.
+>
+> <sub>— from the Content Growth card, Global view</sub>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8B0000,100:0d0d0d&height=2&section=header" width="100%" />
+
+<br />
 
 <a id="dashboard-preview"></a>
-## Dashboard Preview
+## <sub>§ 02</sub> &nbsp; The Feature
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <b>Global Overview — All Countries</b><br /><br />
+      <sub>PLATE I</sub><br />
+      <b>🌍 Global Overview — All Countries</b><br /><br />
       <a href="all_countries.png">
         <img src="all_countries.png" alt="Global Overview - All Countries" width="100%" />
       </a><br />
       <sub><code>8,807</code> titles · <code>69.6%</code> Movies · Peak <b>2019</b> (<code>2,016</code> added)</sub>
     </td>
     <td width="50%" align="center">
-      <b>Filtered View — India</b><br /><br />
+      <sub>PLATE II</sub><br />
+      <b>🇮🇳 Filtered View — India</b><br /><br />
       <a href="single_country_view.png">
         <img src="single_country_view.png" alt="Filtered View - India" width="100%" />
       </a><br />
@@ -43,11 +99,11 @@ An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix
 </table>
 
 <details>
-<summary><b>Open Full-Width Screenshots (100% Zoom)</b></summary>
+<summary><b>🔍 View the plates at full width</b></summary>
 
 <br />
 
-**Global Overview (`All Countries`)**
+**🌍 Global Overview (`All Countries`)**
 
 <a href="all_countries.png">
   <img src="all_countries.png" alt="Netflix Dashboard - Global Full View" width="100%" />
@@ -55,7 +111,7 @@ An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix
 
 <br />
 
-**Dynamic Country View (`India`)**
+**🇮🇳 Dynamic Country View (`India`)**
 
 <a href="single_country_view.png">
   <img src="single_country_view.png" alt="Netflix Dashboard - India Full View" width="100%" />
@@ -63,35 +119,64 @@ An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix
 
 </details>
 
----
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=2&section=header" width="100%" />
+
+<br />
 
 <a id="global-vs-india"></a>
-## Global vs. India — Content Split
+## <sub>§ 03</sub> &nbsp; The Comparison
 
 <a href="content_split.png">
   <img src="content_split.png" alt="Global vs India Netflix Content Split Donut Comparison" width="100%" />
 </a>
 
+<br /><br />
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <sub>GLOBAL — ALL COUNTRIES</sub><br /><br />
+  <h2>69.6%</h2>
+  <sub><b>Movies</b> · 6,131 titles</sub><br />
+  <sub>TV Shows · 30.4% · 2,676 titles</sub>
+</td>
+<td width="50%" align="center">
+  <sub>INDIA — FILTERED</sub><br /><br />
+  <h2>92.0%</h2>
+  <sub><b>Movies</b> · 962 titles</sub><br />
+  <sub>TV Shows · 8.0% · 84 titles</sub>
+</td>
+</tr>
+</table>
+
 <br />
 
 | Metric | Global (`All`) | India (`Filtered`) | Takeaway |
 | :--- | :---: | :---: | :--- |
-| **Total Titles** | `8,807` | `1,046` | India accounts for **~11.9%** of catalog (#2 worldwide) |
+| **Total Titles** | `8,807` | `1,046` | India accounts for **~11.9%** of the catalog — #2 worldwide |
 | **Movies** | `6,131` (**69.6%**) | `962` (**92.0%**) | **+22.4 pp** stronger movie skew in India |
-| **TV Shows** | `2,676` (**30.4%**) | `84` (**8.0%**) | Movie-dominant licensing & originals footprint |
-| **Producing Nations** | `122` | `1` | Multi-country titles split via dimension table |
-| **Addition Peak Year** | **2019** (`2,016`) | **2018** (`349`) | India peaked a year ahead of global additions |
+| **TV Shows** | `2,676` (**30.4%**) | `84` (**8.0%**) | A movie-dominant licensing and originals footprint |
+| **Producing Nations** | `122` | `1` | Multi-country titles split via a dimension table |
+| **Addition Peak Year** | **2019** (`2,016`) | **2018** (`349`) | India peaked a year ahead of the global additions curve |
 | **Leading Genre** | International Movies (`2,752`) | International Movies (`864`) | Dramas ranks #2 in both views (`2,427` / `662`) |
 
----
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E50914,50:8B0000,100:0d0d0d&height=2&section=header" width="100%" />
+
+<br />
 
 <a id="rankings-explorer"></a>
-## Rankings Explorer
+## <sub>§ 04</sub> &nbsp; The Rankings
 
-Click any section below to expand visual bar rankings extracted directly from the dashboard.
+<sub>Four tables, extracted from the dashboard. Expand to read.</sub>
+
+<br />
 
 <details>
-<summary><b>Top 10 Producing Countries (Global)</b></summary>
+<summary><b>🌍 Top 10 Producing Countries (Global)</b></summary>
 
 | # | Country | Visual Share | Titles | Share |
 | :---: | :--- | :--- | :---: | :---: |
@@ -106,12 +191,12 @@ Click any section below to expand visual bar rankings extracted directly from th
 | 9 | Germany | `█░░░░░░░░░░░░░░` | `226` | `2.6%` |
 | 10 | Mexico | `█░░░░░░░░░░░░░░` | `169` | `1.9%` |
 
-*Co-productions are counted against each associated nation; US share matches the dashboard's `41.9%` insight card.*
+*Co-productions are counted against each associated nation; the US share matches the dashboard's `41.9%` insight card.*
 
 </details>
 
 <details>
-<summary><b>Top 10 Genres / Categories (Global)</b></summary>
+<summary><b>🎭 Top 10 Genres / Categories (Global)</b></summary>
 
 | # | Genre / Category | Volume | Titles |
 | :---: | :--- | :--- | :---: |
@@ -124,12 +209,12 @@ Click any section below to expand visual bar rankings extracted directly from th
 | 7 | TV Dramas | `███░░░░░░░░░` | `763` |
 | 8 | Independent Movies | `███░░░░░░░░░` | `756` |
 | 9 | Children & Family Movies | `███░░░░░░░░░` | `641` |
-| 10 | Romantic Movies | `███░░░░░░░░░` | `616` |
+| 10 | Romantic Movies | `███░░░░░░░` | `616` |
 
 </details>
 
 <details>
-<summary><b>Top 10 Directors (Global)</b></summary>
+<summary><b>🎥 Top 10 Directors (Global)</b></summary>
 
 | # | Director | Titles |
 | :---: | :--- | :---: |
@@ -147,9 +232,9 @@ Click any section below to expand visual bar rankings extracted directly from th
 </details>
 
 <details>
-<summary><b>India Deep-Dive (Genres, Content Ratings & Directors)</b></summary>
+<summary><b>🇮🇳 India Deep-Dive — Genres, Ratings & Directors</b></summary>
 
-**Top 10 Genres in India**
+**🎭 Top 10 Genres in India**
 
 | # | Genre | Volume | Titles |
 | :---: | :--- | :--- | :---: |
@@ -164,7 +249,7 @@ Click any section below to expand visual bar rankings extracted directly from th
 | 9 | International TV Shows | `█░░░░░░░░░░░` | `66` |
 | 10 | Horror Movies | `█░░░░░░░░░░░` | `35` |
 
-**Content Ratings in India (Top 10 Shown)**
+**🔞 Content Ratings in India (Top 10 Shown)**
 
 | Rating | Distribution | Titles |
 | :--- | :--- | :---: |
@@ -179,7 +264,7 @@ Click any section below to expand visual bar rankings extracted directly from th
 | TV-Y | `█░░░░░░░░░░░` | `6` |
 | R | `█░░░░░░░░░░░` | `5` |
 
-**Top Directors in India** *(includes 6-title ties)*
+**🎬 Top Directors in India** *(including 6-title ties)*
 
 - **9 titles:** Anurag Kashyap, David Dhawan
 - **8 titles:** Umesh Mehra
@@ -188,10 +273,14 @@ Click any section below to expand visual bar rankings extracted directly from th
 
 </details>
 
----
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=2&section=header" width="100%" />
+
+<br />
 
 <a id="data-model"></a>
-## Data Model & Architecture
+## <sub>§ 05</sub> &nbsp; The Method
 
 ```text
   Dim_Countries ──┐
@@ -201,44 +290,3 @@ Click any section below to expand visual bar rankings extracted directly from th
                          ├──► Interactive Slicers (Country · Rating · Type · Year)
                          ├──► Top 10 & Trend Visuals  ◄── Chart_Axis
                          └──► Dynamic DAX Titles & Live Key Insights Cards
-```
-
-### What's Built In
-- [x] **Multi-slicer interactivity:** Country dropdown, Rating dropdown, `Movie` / `TV Show` buttons, Release Year slider (`1925–2021`)
-- [x] **Dynamic uppercase DAX titles:** Auto-switch wording per selection (`Title Top Countries`, `Title Top Genres`, `Title Top Directors`, `Title Content Growth`) using `HASONEVALUE`, `SELECTEDVALUE`, and `UPPER`
-- [x] **Automated executive insight cards:** Content Distribution, Content Growth, Top Contributor, and Genre Leader refresh live on every filter change
-- [x] **Netflix-inspired dark UI:** Clean charcoal palette with crimson accents and clutter-free visual spacing
-- [ ] **Next up:** Drill-through title details page & AI-assisted summary visuals
-
----
-
-<a id="run-locally"></a>
-## Run Locally
-
-<details>
-<summary><b>How to open <code>netflix.pbix</code> in Power BI Desktop (3 Steps)</b></summary>
-
-1. Download [`netflix.pbix`](https://github.com/Abi-1429/netflix-powerbi-dashboard/raw/main/netflix.pbix) from this repository.
-2. Open it in **Power BI Desktop** (free on Windows via Microsoft Store).
-3. Use the left **Filters** panel to slice by Country, Rating, Type, or Release Year and watch KPIs, titles, and **Key Insights** cards update dynamically.
-
-</details>
-
-| File | Purpose |
-| :--- | :--- |
-| [`netflix.pbix`](netflix.pbix) | Interactive Power BI Desktop report file |
-| [`banner.png`](banner.png) | Dark-themed README hero banner |
-| [`content_split.png`](content_split.png) | Global vs. India Movies/TV split comparison chart |
-| [`all_countries.png`](all_countries.png) | Full global dashboard snapshot |
-| [`single_country_view.png`](single_country_view.png) | Filtered India dashboard snapshot |
-
----
-
-<div align="center">
-
-**Abirami M** — Data Analyst  
-<sub>SQL · Python · Advanced Excel · Power BI · Tableau</sub>
-
-[Download .pbix](https://github.com/Abi-1429/netflix-powerbi-dashboard/raw/main/netflix.pbix) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abi-data-analyst) &nbsp;·&nbsp; [GitHub](https://github.com/Abi-1429) &nbsp;·&nbsp; [Back to Top ↑](#top)
-
-</div>
