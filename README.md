@@ -16,7 +16,7 @@
 
 An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix titles** across **122 producing nations** (`1925–2021`). Built with a dark visual identity, dynamic country-level slicers, auto-updating uppercase DAX chart titles, and live **Key Insights** narrative cards.
 
-> **Interactive tip:** Hover over the **pie charts** for exact counts, click any **dashboard preview** to zoom full-size, and use the **`▶`** toggles below to explore Top 10 rankings and setup steps.
+> **Interactive tip:** Click any **dashboard preview** or **chart** to zoom full-size, and use the **`▶`** toggles below to explore Top 10 rankings and setup steps.
 
 ---
 
@@ -68,23 +68,11 @@ An end-to-end **Power BI Desktop** portfolio dashboard analyzing **8,807 Netflix
 <a id="global-vs-india"></a>
 ## Global vs. India — Content Split
 
-Hover over either chart to inspect the exact split interactively.
+<a href="content_split.png">
+  <img src="content_split.png" alt="Global vs India Netflix Content Split Donut Comparison" width="100%" />
+</a>
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#E50914", "pie2": "#564D4D", "pieTitleTextColor": "#E50914", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#777777", "pieStrokeColor": "#141414", "pieStrokeWidth": "2px"}}}%%
-pie showData
-    title Global Catalog Split (8,807 Titles)
-    "Movies (69.6%)" : 6131
-    "TV Shows (30.4%)" : 2676
-```
-
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#E50914", "pie2": "#564D4D", "pieTitleTextColor": "#E50914", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#777777", "pieStrokeColor": "#141414", "pieStrokeWidth": "2px"}}}%%
-pie showData
-    title India Catalog Split (1,046 Titles)
-    "Movies (92.0%)" : 962
-    "TV Shows (8.0%)" : 84
-```
+<br />
 
 | Metric | Global (`All`) | India (`Filtered`) | Takeaway |
 | :--- | :---: | :---: | :--- |
@@ -205,24 +193,14 @@ Click any section below to expand visual bar rankings extracted directly from th
 <a id="data-model"></a>
 ## Data Model & Architecture
 
-```mermaid
-flowchart LR
-    C["Dim_Countries"] --> F["Fact_Titles<br/>Type · Country · Rating<br/>date_added · Duration"]
-    D["Dim_Directors"] --> F
-    G["Dim_Genres"] --> F
-    AX["Chart_Axis"] --> V["Top 10 & Trend<br/>Visuals"]
-    F --> S["Slicers<br/>Country · Rating · Type · Year"]
-    F --> KPI["KPI Cards &<br/>Donut Split"]
-    F --> V
-    F --> INS["Dynamic Titles &<br/>Key Insights Cards"]
-
-    classDef dim fill:#242429,stroke:#666666,color:#FFFFFF,stroke-width:1px
-    classDef fact fill:#B81D24,stroke:#E50914,color:#FFFFFF,stroke-width:2px
-    classDef ui fill:#141418,stroke:#E50914,color:#FFFFFF,stroke-width:1px
-
-    class C,D,G,AX dim
-    class F fact
-    class S,KPI,V,INS ui
+```text
+  Dim_Countries ──┐
+  Dim_Directors ──┼──► [ Fact_Titles ] ──► KPI Cards & Donut Split
+  Dim_Genres    ──┘      Type · Country · Rating · date_added · Duration
+                         │
+                         ├──► Interactive Slicers (Country · Rating · Type · Year)
+                         ├──► Top 10 & Trend Visuals  ◄── Chart_Axis
+                         └──► Dynamic DAX Titles & Live Key Insights Cards
 ```
 
 ### What's Built In
@@ -250,6 +228,7 @@ flowchart LR
 | :--- | :--- |
 | [`netflix.pbix`](netflix.pbix) | Interactive Power BI Desktop report file |
 | [`banner.png`](banner.png) | Dark-themed README hero banner |
+| [`content_split.png`](content_split.png) | Global vs. India Movies/TV split comparison chart |
 | [`all_countries.png`](all_countries.png) | Full global dashboard snapshot |
 | [`single_country_view.png`](single_country_view.png) | Filtered India dashboard snapshot |
 
